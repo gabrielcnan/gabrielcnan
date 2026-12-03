@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/nant-monochrome.png" alt="NAN | Gabriel Nantes | IT Infrastructure, Networking, Automation & Cybersecurity" width="100%" />
+  <img src="nant-monochrome.png" alt="NAN | Gabriel Nantes | IT Infrastructure, Networking, Automation & Cybersecurity" width="100%" />
 </div>
 
 # Gabriel Nantes
